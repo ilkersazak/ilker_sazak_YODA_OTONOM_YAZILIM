@@ -1,0 +1,7 @@
+Toplam ölçüm sayısı: 61
+Eksik ölçüm sayısı: 2
+Ortalama hız: 15.72 km/h
+Maksimum hız: 34.4 km/h (41. saniye)
+Aracın durduğu süre: 15 saniye
+30 km/h limitinin aşıldığı ölçüm sayısı: 9
+Kat edilen yaklaşık mesafe: 257.69 m
